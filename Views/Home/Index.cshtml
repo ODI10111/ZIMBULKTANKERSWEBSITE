@@ -1,7 +1,10 @@
-﻿@{
+﻿@model ContactFormViewModel
+
+@{
     ViewBag.Title = "Home";
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
+
 
 <!-- HERO -->
 <section class="hero-section d-flex align-items-center" id="top">
@@ -54,19 +57,19 @@
             <div class="col-lg-6">
                 <div class="hero-card shadow-lg">
                     <h5 class="fw-semibold mb-3">Key Routes & Coverage</h5>
-                    <p class="small mb-4">
+                    <p class="mb-4">
                         We have built a solid support network along key routes and corridors
                         in Southern Africa with established infrastructure and offices in
                         South Africa, Zimbabwe and Zambia.
                     </p>
-                    <ul class="list-unstyled small mb-4">
+                    <ul class="list-unstyled mb-4">
                         <li>✔ Cross-border liquid bulk logistics</li>
                         <li>✔ Dedicated regional support teams</li>
                         <li>✔ Compliance with local & international legislation</li>
                         <li>✔ Focus on SHREQ and continuous improvement</li>
                     </ul>
 
-                    <div class="border-top pt-3 small">
+                    <div class="border-top pt-3">
                         <div class="d-flex justify-content-between flex-wrap">
                             <span>Head Office: Johannesburg, South Africa</span>
                             <span class="fw-semibold">Tel: +27 11 578 2300</span>
@@ -81,7 +84,7 @@
 <!-- ABOUT -->
 <section class="section-padding" id="about">
     <div class="container">
-        <div class="row justify-content-center mb-4">
+        <div class="row justify-content-center mb-5">
             <div class="col-xl-8 col-lg-10 text-center section-narrow">
                 <h2 class="section-title">About Us</h2>
                 <p>
@@ -99,8 +102,8 @@
 
         <div class="row gy-4">
             <div class="col-lg-6">
-                <div class="info-box shadow-sm h-100">
-                    <h5 class="fw-semibold mb-3">Why clients choose Zimbulk Tankers</h5>
+                <div class="info-box h-100">
+                    <h5>Why clients choose Zimbulk Tankers</h5>
                     <ul class="mb-0">
                         <li>Specialised liquid bulk expertise</li>
                         <li>Cross-border capability and route knowledge</li>
@@ -109,12 +112,15 @@
                     </ul>
                 </div>
             </div>
+
             <div class="col-lg-6">
-                <div class="info-box shadow-sm h-100">
-                    <h5 class="fw-semibold mb-3">Operational Footprint</h5>
+                <div class="info-box h-100">
+                    <h5>Operational Footprint</h5>
                     <p class="mb-1">Head Office – Johannesburg, South Africa</p>
                     <p class="mb-1">Regional offices in Pietermaritzburg, Harare and Lusaka</p>
-                    <p class="mb-0">Support along key North–South and East–West corridors in Southern Africa</p>
+                    <p class="mb-0">
+                        Support along key North–South and East–West corridors in Southern Africa
+                    </p>
                 </div>
             </div>
         </div>
@@ -126,7 +132,7 @@
     <div class="container">
         <div class="text-center mb-5">
             <h2 class="section-title">Our Services</h2>
-            <p class="text-muted section-narrow">
+            <p class="section-narrow">
                 End-to-end cross-border liquid bulk logistics solutions tailored for your business.
             </p>
         </div>
@@ -135,8 +141,8 @@
             <div class="col-md-4">
                 <div class="card service-card h-100">
                     <div class="card-body">
-                        <h5 class="card-title fw-semibold">Cross-Border Transport</h5>
-                        <p class="card-text small">
+                        <h5 class="card-title">Cross-Border Transport</h5>
+                        <p class="card-text">
                             Specialist transport of bulk liquids across key Southern African
                             trade corridors with well-established support networks.
                         </p>
@@ -147,8 +153,8 @@
             <div class="col-md-4">
                 <div class="card service-card h-100">
                     <div class="card-body">
-                        <h5 class="card-title fw-semibold">Logistics & Planning</h5>
-                        <p class="card-text small">
+                        <h5 class="card-title">Logistics & Planning</h5>
+                        <p class="card-text">
                             Route planning, scheduling and operational coordination designed
                             to minimise downtime and optimise delivery times.
                         </p>
@@ -159,8 +165,8 @@
             <div class="col-md-4">
                 <div class="card service-card h-100">
                     <div class="card-body">
-                        <h5 class="card-title fw-semibold">Compliance & SHREQ</h5>
-                        <p class="card-text small">
+                        <h5 class="card-title">Compliance & SHREQ</h5>
+                        <p class="card-text">
                             Strong focus on safety, health, risk, environment and quality
                             with continuous training, auditing and improvement.
                         </p>
@@ -171,163 +177,118 @@
     </div>
 </section>
 
-<!-- COMMITMENT -->
-<section class="section-padding" id="commitment">
-    <div class="container">
-        <div class="text-center mb-5">
-            <h2 class="section-title">Our Commitment</h2>
-            <p class="text-muted section-narrow">
-                We are committed to operating safely, responsibly and sustainably across all our operations.
-            </p>
-        </div>
-
-        <div class="row g-4">
-            <div class="col-md-6 col-lg-4">
-                <div class="commitment-card">
-                    <h5>Innovation & Safety</h5>
-                    <p class="small mb-0">
-                        Be innovative and create policies and procedures for a safer environment.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="commitment-card">
-                    <h5>Zero Incidents</h5>
-                    <p class="small mb-0">
-                        Eliminate incidents across our operations through continuous improvement.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="commitment-card">
-                    <h5>SHREQ Excellence</h5>
-                    <p class="small mb-0">
-                        Set high SHREQ objectives, monitor progress and drive consistent performance.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="commitment-card">
-                    <h5>Skills Development</h5>
-                    <p class="small mb-0">
-                        Continuously train and develop skills for all employees.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="commitment-card">
-                    <h5>Full Compliance</h5>
-                    <p class="small mb-0">
-                        Ensure compliance with all applicable local and international legislation.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="commitment-card">
-                    <h5>SQAS Focus</h5>
-                    <p class="small mb-0">
-                        Maintain SQAS (Safety and Quality Assessment for Sustainability) standards.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- LOCATIONS -->
-<section class="section-padding bg-light" id="locations">
-    <div class="container">
-        <div class="text-center mb-5">
-            <h2 class="section-title">Our Locations</h2>
-            <p class="text-muted section-narrow">
-                Regional presence across Southern Africa to support your operations.
-            </p>
-        </div>
-
-        <div class="row g-4 justify-content-center">
-            <div class="col-md-4">
-                <div class="location-card">
-                    <h5>South Africa</h5>
-                    <p class="small mb-1">Head Office: Johannesburg</p>
-                    <p class="small mb-0">
-                        113 EP Malan Road, Pomona, Kempton Park, 1619
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="location-card">
-                    <h5>Zimbabwe</h5>
-                    <p class="small mb-1">Harare Office</p>
-                    <p class="small mb-0">
-                        Operational support for cross-border routes in and out of Zimbabwe.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="location-card">
-                    <h5>Zambia</h5>
-                    <p class="small mb-1">Zambian Operations</p>
-                    <p class="small mb-0">
-                        Established infrastructure supporting key regional corridors.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- CONTACT -->
 <section class="section-padding" id="contact">
     <div class="container">
-        <div class="row gy-4">
-            <div class="col-lg-6">
-                <h2 class="section-title">Contact Us</h2>
-                <p>
-                    For enquiries about our services, cross-border routes, or operational support,
-                    please contact our head office or send us a message and we will respond promptly.
-                </p>
+        <div class="text-center mb-5">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-narrow">
+                For enquiries related to operations, logistics, compliance or administration,
+                please contact the relevant team member below or reach out to our head office.
+            </p>
+        </div>
 
-                <div class="contact-details-box">
-                    <h5 class="fw-semibold mb-3">Head Office – Johannesburg</h5>
-                    <p class="mb-1 small">Tel: +27 11 578 2300</p>
-                    <p class="mb-1 small">Address: 113 EP Malan Road, Pomona, Kempton Park, 1619</p>
-                    <p class="mb-0 small">Office Hours: 07:30 – 17:00, Monday to Friday</p>
+        <!-- MANAGEMENT CONTACTS -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-4">
+                <div class="contact-person">
+                    <h5>General Manager</h5>
+                    <p class="name">Fred Kingsley</p>
+                    <a href="mailto:fred@zimbulktankers.co.za">fred@zimbulktankers.co.za</a>
                 </div>
-
-                <p class="small text-muted mt-3 mb-0">
-                    Additional regional offices are based in Pietermaritzburg, Harare and Lusaka.
-                </p>
             </div>
 
-            <div class="col-lg-6">
-                <!-- Simple contact form (front-end only) -->
-                <div class="card shadow-sm">
-                    <div class="card-body">
-                        <h5 class="fw-semibold mb-3">Send us a message</h5>
-                        <form>
-                            <div class="mb-3">
-                                <label for="name" class="form-label">Name</label>
-                                <input id="name" class="form-control" placeholder="Your name" />
-                            </div>
-                            <div class="mb-3">
-                                <label for="email" class="form-label">Email</label>
-                                <input id="email" type="email" class="form-control" placeholder="you@example.com" />
-                            </div>
-                            <div class="mb-3">
-                                <label for="message" class="form-label">Message</label>
-                                <textarea id="message" rows="4" class="form-control" placeholder="How can we help?"></textarea>
-                            </div>
-                            <button type="button" class="btn btn-primary w-100">
-                                Submit Enquiry
-                            </button>
-                            <p class="small text-muted mt-2 mb-0">
-                                (Hook this form up to your MVC controller / email logic as needed.)
-                            </p>
-                        </form>
-                    </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="contact-person">
+                    <h5>Operations Manager</h5>
+                    <p class="name">Shaun Smith</p>
+                    <a href="mailto:shaun@zimbulktankers.co.za">shaun@zimbulktankers.co.za</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="contact-person">
+                    <h5>Marketing &amp; Development Manager</h5>
+                    <p class="name">Vimal Ganesh</p>
+                    <a href="mailto:vimal@zimbulktankers.co.za">vimal@zimbulktankers.co.za</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="contact-person">
+                    <h5>SHEQ Manager</h5>
+                    <p class="name">Lee Dry</p>
+                    <a href="mailto:lee@zimbulktankers.co.za">lee@zimbulktankers.co.za</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="contact-person">
+                    <h5>Financial Manager</h5>
+                    <p class="name">Isabel Kruger</p>
+                    <a href="mailto:isabel@zimbulktankers.co.za">isabel@zimbulktankers.co.za</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- HEAD OFFICE -->
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="contact-details-box text-center">
+                    <h4 class="mb-3">Head Office – Johannesburg</h4>
+                    <p class="mb-1"><strong>Tel:</strong> +27 11 578 2300</p>
+                    <p class="mb-1">
+                        113 EP Malan Road, Pomona,<br />
+                        Kempton Park, 1619
+                    </p>
+                    <p class="mb-0">
+                        <strong>Office Hours:</strong><br />
+                        07:30 – 17:00 (Monday to Friday)
+                    </p>
                 </div>
             </div>
         </div>
     </div>
+
+
+    <div class="row justify-content-center mt-5">
+        <div class="col-lg-6">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="fw-semibold mb-3">Send us a message</h5>
+
+                    @if (TempData["Success"] != null)
+                    {
+                        <div class="alert alert-success">
+                            @TempData["Success"]
+                        </div>
+                    }
+
+                    <form asp-action="SendContactEmail" method="post">
+                        <div class="mb-3">
+                            <label class="form-label">Name</label>
+                            <input asp-for="Name" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Your Email</label>
+                            <input asp-for="Email" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea asp-for="Message" rows="4" class="form-control"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
 </section>
+
 

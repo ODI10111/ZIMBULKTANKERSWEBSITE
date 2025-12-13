@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\models\\contactformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|solutionrelative:models\\contactformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\views\\home\\memberships.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -29,10 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\views\\home\\southafrica.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|solutionrelative:views\\home\\southafrica.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|c:\\users\\jival\\onedrive\\documents\\c# projects\\zimbulktankers\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3077836B-EEBD-4C77-8306-F146F93A7980}|ZIMBULKTANKERS.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,11 +46,99 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Models\\ContactFormViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ContactFormViewModel.cs",
+              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Models\\ContactFormViewModel.cs",
+              "RelativeToolTip": "Models\\ContactFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T00:03:04.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Certifications.cshtml",
+              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Certifications.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Certifications.cshtml",
+              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Certifications.cshtml",
+              "RelativeToolTip": "Views\\Home\\Certifications.cshtml",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T23:14:19.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Zimbabwe.cshtml",
+              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Zimbabwe.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Zimbabwe.cshtml",
+              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Zimbabwe.cshtml",
+              "RelativeToolTip": "Views\\Home\\Zimbabwe.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T23:14:03.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SouthAfrica.cshtml",
+              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\SouthAfrica.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\SouthAfrica.cshtml",
+              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\SouthAfrica.cshtml",
+              "RelativeToolTip": "Views\\Home\\SouthAfrica.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T23:13:47.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Controllers\\HomeController.cs*",
+              "RelativeToolTip": "Controllers\\HomeController.cs*",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEAAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:10:01.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAYwBUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-10T23:05:24.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Index.cshtml*",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml*",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAswBEBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T23:04:14.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Memberships.cshtml",
               "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Memberships.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Memberships.cshtml",
@@ -59,80 +151,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Certifications.cshtml",
-              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Certifications.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Certifications.cshtml",
-              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Certifications.cshtml",
-              "RelativeToolTip": "Views\\Home\\Certifications.cshtml",
-              "ViewState": "AgIAADUAAAAAAAAAAAAmwFAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-10T23:14:19.179Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Zimbabwe.cshtml",
-              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Zimbabwe.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Zimbabwe.cshtml",
-              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Zimbabwe.cshtml",
-              "RelativeToolTip": "Views\\Home\\Zimbabwe.cshtml",
-              "ViewState": "AgIAABoAAAAAAAAAAAAmwDUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-10T23:14:03.183Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "SouthAfrica.cshtml",
-              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\SouthAfrica.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\SouthAfrica.cshtml",
-              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\SouthAfrica.cshtml",
-              "RelativeToolTip": "Views\\Home\\SouthAfrica.cshtml",
-              "ViewState": "AgIAACEAAAAAAAAAAAAmwDwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-10T23:13:47.824Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAuwBsAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-10T23:10:01.502Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\wwwroot\\css\\site.css*",
-              "RelativeToolTip": "wwwroot\\css\\site.css*",
-              "ViewState": "AgIAAPUAAAAAAAAAAAAgwBUBAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-10T23:05:24.786Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAADABAAAAAAAAAAAiwEwBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-10T23:04:14.096Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\jival\\OneDrive\\Documents\\c# projects\\ZIMBULKTANKERS\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
@@ -140,8 +158,7 @@
               "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-10T23:03:53.625Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-10T23:03:53.625Z"
             }
           ]
         }

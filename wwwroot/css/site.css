@@ -276,3 +276,51 @@ small {
 .form-control {
     font-size: 1rem;
 }
+
+
+
+/* =========================
+   CONTACT PERSON CARDS
+   ========================= */
+
+.contact-person {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    padding: 2rem 1.8rem;
+    border: 1px solid #e5e7eb;
+    border-top: 5px solid var(--zb-red);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .contact-person:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-person h5 {
+        font-size: 1.45rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        color: var(--zb-dark);
+    }
+
+    .contact-person .name {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 0.6rem;
+        color: #111827;
+    }
+
+    .contact-person a {
+        font-size: 1.15rem;
+        font-weight: 500;
+        color: var(--zb-red);
+        text-decoration: none;
+        word-break: break-word;
+    }
+
+        .contact-person a:hover {
+            text-decoration: underline;
+        }

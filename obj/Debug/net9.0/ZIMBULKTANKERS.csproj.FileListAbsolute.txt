@@ -94,4 +94,5 @@ C:\Users\jival\OneDrive\Documents\c# projects\ZIMBULKTANKERS\obj\Debug\net9.0\re
 C:\Users\jival\OneDrive\Documents\c# projects\ZIMBULKTANKERS\obj\Debug\net9.0\ZIMBULKTANKERS.pdb
 C:\Users\jival\OneDrive\Documents\c# projects\ZIMBULKTANKERS\obj\Debug\net9.0\ZIMBULKTANKERS.genruntimeconfig.cache
 C:\Users\jival\OneDrive\Documents\c# projects\ZIMBULKTANKERS\obj\Debug\net9.0\ref\ZIMBULKTANKERS.dll
-C:\Users\jival\OneDrive\Documents\c# projects\ZIMBULKTANKERS\obj\Debug\net9.0\compressed\438pcpuz48-zo8cm6sb5g.gz
+C:\Users\jival\OneDrive\Documents\c# projects\ZIMBULKTANKERS\obj\Debug\net9.0\ZIMBULKTANKERS.sourcelink.json
+C:\Users\jival\OneDrive\Documents\c# projects\ZIMBULKTANKERS\obj\Debug\net9.0\compressed\438pcpuz48-x47zb2e0wt.gz

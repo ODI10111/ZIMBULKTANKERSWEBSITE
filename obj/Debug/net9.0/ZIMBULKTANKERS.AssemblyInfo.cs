@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZIMBULKTANKERS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c3a287822955eb11088debdbc434b625e2312f4e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af378e3f9edf0cf28cd21292b52ec322154f966c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZIMBULKTANKERS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZIMBULKTANKERS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

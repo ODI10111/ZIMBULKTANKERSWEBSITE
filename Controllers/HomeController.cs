@@ -31,6 +31,12 @@ namespace ZIMBULKTANKERS.Controllers
             return View();
         }
 
+        public ActionResult Zambia()
+        {
+            return View();
+        }
+
+
         public ActionResult Certifications()
         {
             return View();
